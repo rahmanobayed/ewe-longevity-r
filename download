@@ -1,0 +1,4 @@
+outputs/*.csv
+.Rhistory
+.RData
+.Rproj.user/
